@@ -65,3 +65,18 @@ processors:
       context: record
       attributes: [client.address, source.address, custom.address]
 ```
+
+
+## Maxmind Download Provider
+
+```yaml
+processors:
+    # processor name: geoip
+    geoip:
+      providers:
+        maxmind_download:
+          database_url: https://<licensed-source>/GeoLite2-City.tar.gz
+      context: record
+      attributes: [client.address, source.address, custom.address]
+```
+
